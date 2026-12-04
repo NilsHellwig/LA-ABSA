@@ -35,13 +35,17 @@ This repository contains the official implementation of **LA-ABSA**: an LLM (Gem
 
 | Path | Content |
 |---|---|
-| `absa_core/` | Data loader, prompt loader, output validator, Ollama client, trainers and the DLO / Paraphrase classifiers; datasets, prompts and few-shot examples (Rest15, Rest16, FlightABSA, OATS Coursera, OATS Hotels) |
+| `absa_core/` | Data loader, prompt loader, output validator, Ollama client, trainers and the DLO / Paraphrase classifiers; prompts. Datasets and few-shot examples go to `absa_core/datasets/` and `absa_core/fs_examples/` (not included, see Datasets) |
 | `01_create_annotated_examples/` | `01_llm_annotate_train.py`: LLM annotation (5 seeds per setting); `02_eda_few_shot_augmenter.py`: EDA baseline |
 | `02_trainer/` | `01_train_llm_annotations.py`: fine-tuning on the LLM-annotated examples; `03_train_traditional_augmentation.py`: EDA baseline |
 | `_out_synthetic_examples/` | LLM annotations and EDA augmentations used in the paper |
 | `plots/` | Notebooks that create the tables, figures and numbers of the paper |
 
 The `*_with_time.py` scripts run the same pipeline on a sample and record time, GPU power and memory for the energy analysis.
+
+## 📦 Datasets
+
+The datasets (Rest15, Rest16, FlightABSA, OATS Coursera, OATS Hotels) and the few-shot examples are not included in this repository. They are available on request. Place them in `absa_core/datasets/` and `absa_core/fs_examples/`. These paths are listed in `.gitignore`.
 
 ## 🛠️ Setup & Usage
 
